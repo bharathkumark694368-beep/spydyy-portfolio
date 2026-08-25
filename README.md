@@ -1,14 +1,15 @@
-# 🕸️ Sai Krishna Gummadidala | Spider-Man Portfolio 🕷️
+# 🕸️ Kuruva Bharath Kumar | Spider-Man Portfolio 🕷️
 
 > *"With great code comes great responsibility."*
 
-Welcome to the official repository of **Sai Krishna Gummadidala** — Full-Stack Software Development Engineer & AI/ML Specialist. This portfolio is built with a custom Spider-Man suit theme, incorporating dual-layer mask spotlight animations, GSAP scroll triggers, interactive skill web matrices, and real-time email delivery.
+Welcome to the official repository of **Kuruva Bharath Kumar** — AI & ML Engineer, Full-Stack Developer, and Salesforce Specialist. This portfolio is built with a custom Spider-Man suit theme, incorporating dual-layer mask spotlight animations, GSAP scroll triggers, interactive skill web matrices, and real-time email delivery.
 
 ---
 
 ## 🚀 Live Demo & Repository
-- 🌐 **Live Website**: [https://saikrishna-portfolio-drab.vercel.app/](https://saikrishna-portfolio-drab.vercel.app/)
-- 💻 **GitHub Repository**: [https://github.com/Saikrishna1124/saikrishna-portfolio](https://github.com/Saikrishna1124/saikrishna-portfolio)
+- 💻 **GitHub Repository**: [https://github.com/bharathkumark694368-beep](https://github.com/bharathkumark694368-beep)
+- 💼 **LinkedIn Profile**: [https://www.linkedin.com/in/bharath-kumar-kuruva-513195317/](https://www.linkedin.com/in/bharath-kumar-kuruva-513195317/)
+- 🧠 **LeetCode Profile**: [https://leetcode.com/u/bharathkumar27022005/](https://leetcode.com/u/bharathkumar27022005/)
 
 ---
 
@@ -30,7 +31,7 @@ Welcome to the official repository of **Sai Krishna Gummadidala** — Full-Stack
 | **Animations & FX** | GSAP 3 (ScrollTrigger, Timelines), Canvas, SVG Web Filters |
 | **Icons & Visuals** | Lucide React, Custom Spider-Man Suit Photography |
 | **Form Backend** | Web3Forms API (Direct Inbox Delivery) |
-| **Deployment** | Vercel / Netlify |
+| **Deployment** | Vercel / Render |
 
 ---
 
@@ -38,10 +39,10 @@ Welcome to the official repository of **Sai Krishna Gummadidala** — Full-Stack
 
 - **🎭 Dual-Layer Identity Mask**: Move your cursor across the Hero section to reveal the underlying suit layer through an interactive spotlight mask.
 - **⚡ High-Performance GSAP Motion**: Smooth scroll triggers, card reveals, floating Spider-Man suit graphics, and interactive skill bars.
-- **💼 Interactive Career Timeline**: Experience & Education timelines highlighting full-stack projects, Elevate Labs internship, and Parul University SDE curriculum.
-- **🛠️ Project Web Grid**: Showcases flagship projects including **CareerMap** (AI Career Path Architect), **NexusLearn** (AI LMS), and **CampusPro**.
-- **📩 Real-Time Web3Forms Integration**: Contact form connected directly to `saikrishnagummadidala34@gmail.com` with instant validation and mailto fallbacks.
-- **📄 LaTeX Resume Download**: One-click download button for `Sai_Krishna_Resume.pdf`.
+- **💼 Interactive Career Timeline**: Experience & Education timelines highlighting 3 APSCHE-certified internships (Machine Learning, DSA, and Salesforce Administration at Sri Vensy Tech) and Parul University CSE (AI & ML) coursework.
+- **🛠️ Project Web Grid**: Showcases flagship projects including **CareerMap** (AI Career Platform), **NexusLearn** (AI LMS), and **Kidney Stone Detection** (Deep Learning Medical Imaging).
+- **📩 Real-Time Web3Forms Integration**: Contact form connected directly to `bharathkumark694368@gmail.com` with instant validation and mailto fallbacks.
+- **📄 Resume Download**: One-click download button for `Bharath_Kumar_Resume.pdf`.
 
 ---
 
@@ -51,8 +52,8 @@ To run this project on your local machine:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Saikrishna1124/saikrishna-portfolio.git
-   cd saikrishna-portfolio
+   git clone https://github.com/bharathkumark694368-beep/spydyy-portfolio.git
+   cd spydyy-portfolio
    ```
 
 2. **Install dependencies**:
@@ -72,11 +73,13 @@ To run this project on your local machine:
 
 ---
 
-## 📬 Connect with Sai Krishna
+## 📬 Connect with Bharath Kumar
 
-- 📧 **Email**: [saikrishnagummadidala34@gmail.com](mailto:saikrishnagummadidala34@gmail.com)
-- 🐙 **GitHub**: [github.com/Saikrishna1124](https://github.com/Saikrishna1124)
-- 💼 **LinkedIn**: [linkedin.com/in/sai-krishna-gummadidala](https://www.linkedin.com/in/sai-krishna-gummadidala-261984354/)
+- 📧 **Email**: [bharathkumark694368@gmail.com](mailto:bharathkumark694368@gmail.com)
+- 🐙 **GitHub**: [github.com/bharathkumark694368-beep](https://github.com/bharathkumark694368-beep)
+- 💼 **LinkedIn**: [linkedin.com/in/bharath-kumar-kuruva-513195317](https://www.linkedin.com/in/bharath-kumar-kuruva-513195317/)
+- 🧠 **LeetCode**: [leetcode.com/u/bharathkumar27022005](https://leetcode.com/u/bharathkumar27022005/)
 
 ---
-*Built with ❤️ & Web-Slinging Energy by Sai Krishna Gummadidala.*
+*Built with ❤️ & Web-Slinging Energy by Kuruva Bharath Kumar.*
+

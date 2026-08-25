@@ -22,143 +22,177 @@ import {
 gsap.registerPlugin(ScrollTrigger);
 
 const USER_INFO = {
-  name: "Sai Krishna Gummadidala",
-  shortName: "Sai Krishna",
-  role: "Full-Stack Developer | AI/ML Engineer",
-  email: "saikrishnagummadidala34@gmail.com",
-  phone: "+91 7013868178",
-  location: "Guntur, Andhra Pradesh",
-  github: "https://github.com/Saikrishna1124",
-  linkedin: "https://www.linkedin.com/in/sai-krishna-gummadidala-261984354/",
-  resume: "/sai_resume.pdf",
+  name: "Kuruva Bharath Kumar",
+  shortName: "Bharath Kumar",
+  role: "AI & ML Engineer | Full-Stack Developer",
+  email: "bharathkumark694368@gmail.com",
+  phone: "+91-9100969588",
+  location: "Andhra Pradesh, India",
+  github: "https://github.com/bharathkumark694368-beep",
+  linkedin: "https://www.linkedin.com/in/bharath-kumar-kuruva-513195317/",
+  leetcode: "https://leetcode.com/u/bharathkumar27022005/",
+  resume: "/bharath_resume.pdf",
   web3formsKey: "c57a6561-c89f-4387-b409-513d04ae42db",
 };
 
 const skills = [
-  { name: "Python & Django", category: "Languages & Frameworks", level: "Advanced" },
-  { name: "React & TypeScript", category: "Frontend", level: "Advanced" },
-  { name: "Node.js & Express", category: "Backend", level: "Advanced" },
-  { name: "Google Gemini API", category: "AI & ML", level: "Advanced" },
+  { name: "Python & TensorFlow", category: "AI & Machine Learning", level: "Advanced" },
+  { name: "Deep Learning & Neural Networks", category: "AI & Machine Learning", level: "Advanced" },
+  { name: "React.js & TypeScript", category: "Frontend", level: "Advanced" },
+  { name: "Node.js & Express.js", category: "Backend", level: "Advanced" },
+  { name: "Salesforce Admin & Flows", category: "CRM & Cloud", level: "Proficient" },
   { name: "PostgreSQL & MySQL", category: "Databases", level: "Advanced" },
   { name: "MongoDB & Firebase", category: "Databases", level: "Proficient" },
-  { name: "Tailwind CSS & GSAP", category: "Frontend", level: "Advanced" },
-  { name: "REST APIs & Auth", category: "Backend", level: "Advanced" },
-  { name: "AWS & Vercel / Render", category: "DevOps & Cloud", level: "Proficient" },
+  { name: "Generative AI, LLMs & NLP", category: "AI & ML", level: "Advanced" },
   { name: "DSA & OOP Concepts", category: "Core CS", level: "Advanced" },
+  { name: "AWS & Vercel / Render", category: "DevOps & Cloud", level: "Proficient" },
 ];
 
 const projects = [
   {
-    title: "CareerMap -- AI Guidance Platform",
-    subtitle: "Flagship Project",
+    title: "CareerMap -- AI Career Guidance Platform",
+    subtitle: "AI Flagship Platform",
     description:
-      "AI-powered career platform that analyzes resumes, identifies skill gaps, generates personalized roadmaps via Gemini API, and visualizes insights.",
+      "AI-powered career platform with resume analysis, skill-gap detection, and personalized roadmaps via Gemini AI; scalable Express.js/PostgreSQL backend with Recharts dashboards.",
     tags: [
       "TypeScript",
       "React.js",
       "Tailwind CSS",
       "Node.js",
+      "Express.js",
+      "Drizzle ORM",
       "PostgreSQL",
       "Gemini AI",
       "Recharts",
     ],
-    githubUrl: "https://github.com/Saikrishna1124/CareerMap",
+    githubUrl: "https://github.com/bharathkumark694368-beep",
     liveUrl: "https://careermap-c2vx.onrender.com/",
   },
   {
-    title: "NexusLearn -- Smart E-Learning",
-    subtitle: "Full-Stack AI Platform",
+    title: "NexusLearn -- AI E-Learning Platform",
+    subtitle: "Full-Stack AI LMS",
     description:
-      "Full-stack e-learning platform with JWT authentication, real-time Firebase sync for 100+ resources, Gemini AI recommendations, and interactive 3D elements.",
-    tags: ["React", "TypeScript", "Node.js", "Express", "Firebase", "Gemini AI"],
-    githubUrl: "https://github.com/Saikrishna1124/NexusLearn",
+      "Full-stack e-learning platform with JWT authentication, role-based access, Gemini AI-generated personalized learning paths, and real-time Firebase sync.",
+    tags: ["React.js", "TypeScript", "Node.js", "Firebase", "Gemini AI"],
+    githubUrl: "https://github.com/bharathkumark694368-beep",
     liveUrl: "https://nexus-learn-lyart.vercel.app/",
   },
   {
-    title: "CampusPro -- College Management",
-    subtitle: "Enterprise System",
+    title: "Kidney Stone Detection using Deep Learning",
+    subtitle: "Deep Learning & Medical AI",
     description:
-      "College management system featuring secure authentication, attendance tracking, student records, and academic workflows with Django ORM relational schema.",
-    tags: ["Django", "Python", "MySQL", "HTML5", "CSS3", "JavaScript"],
-    githubUrl: "https://github.com/Saikrishna1124/CampusPro",
-    liveUrl:
-      "https://campus-pro-zfrb-jsklfghsq-saikrishna1124s-projects.vercel.app/",
+      "Deep learning detection system using YOLO, VGG16, EfficientNet, and SegNet for image segmentation and classification, deployed via a Flask/Django web app.",
+    tags: ["Python", "TensorFlow", "Flask", "Django", "OpenCV", "YOLO", "VGG16", "EfficientNet", "SegNet"],
+    githubUrl: "https://github.com/bharathkumark694368-beep/Kidney-stone-detection",
+    liveUrl: "https://github.com/bharathkumark694368-beep/Kidney-stone-detection",
   },
 ];
 
 const experiences = [
   {
-    title: "Python Developer Intern",
-    company: "Elevate Labs",
-    period: "Sep 2025 -- Nov 2025",
-    award: "Best Performer Award",
+    title: "Machine Learning Intern",
+    company: "Sri Vensy Tech Pvt. Ltd. (APSCHE)",
+    period: "Apr 2025 -- Jun 2025",
+    award: "APSCHE Certified (340 Hours)",
+    certificateUrl: "https://drive.google.com/file/d/1Ko7FdFGu3MdKkxKw3iKW9RF_UEuT5z7R/view?usp=sharing",
     description:
-      "Engineered high-performance backend APIs and data processing workflows, delivering measurable response time improvements and zero-downtime reliability ahead of release deadlines.",
+      "Completed a 340-hour industry internship building predictive ML models in Python/TensorFlow, covering data preprocessing, feature engineering, and model evaluation with NumPy, Pandas, and Scikit-learn.",
     bullets: [
-      "Built and optimized 5+ production REST API endpoints in Python, reducing API response times by 25% through database query optimization.",
-      "Identified and resolved critical backend reliability issues ahead of tight production release deadlines.",
-      "Collaborated with senior software engineers to write unit test suites and streamline backend API integration.",
+      "Built and deployed predictive machine learning models in Python and TensorFlow.",
+      "Performed end-to-end data preprocessing, feature extraction, and model evaluation with Scikit-learn.",
+      "Optimized model evaluation pipelines using NumPy, Pandas, and statistical analysis.",
     ],
-    highlights: ["Python", "REST APIs", "Query Optimization", "Testing", "Django", "PostgreSQL"],
+    highlights: ["Python", "TensorFlow", "Scikit-Learn", "NumPy", "Pandas", "Feature Engineering"],
+  },
+  {
+    title: "Data Structures and Algorithms Intern",
+    company: "Sri Vensy Tech (APSCHE)",
+    period: "Apr 2025 -- Jun 2025",
+    award: "APSCHE Certified (340 Hours)",
+    certificateUrl: "https://drive.google.com/file/d/1h-k12hsPF_aW-CcJIhg4erJpLN903-Az/view?usp=sharing",
+    description:
+      "Completed a 340-hour DSA internship implementing sorting, recursion, trees, graphs, heaps, and dynamic programming; solved optimized coding challenges to strengthen problem-solving efficiency.",
+    bullets: [
+      "Implemented advanced data structures including trees, graphs, heaps, and hash tables.",
+      "Solved optimized coding challenges focusing on dynamic programming and graph algorithms.",
+      "Strengthened problem-solving efficiency, time complexity analysis, and algorithmic optimization.",
+    ],
+    highlights: ["DSA", "Data Structures", "Algorithms", "Dynamic Programming", "Trees & Graphs", "Optimization"],
+  },
+  {
+    title: "Salesforce Admin Intern",
+    company: "Sri Vensy Tech Pvt. Ltd. (APSCHE)",
+    period: "Dec 2025 -- Feb 2026",
+    award: "APSCHE Certified (340 Hours)",
+    certificateUrl: "https://drive.google.com/file/d/1lra6L14dJr9sDkAodR8JbP1WAXMRx3uU/view?usp=sharing",
+    description:
+      "Completed a 340-hour internship configuring objects, validation rules, and Flows; built reports and dashboards and managed Profiles and Permission Sets.",
+    bullets: [
+      "Configured standard and custom objects, validation rules, page layouts, and automated Flows.",
+      "Architected security models managing Profiles, Roles, and Permission Sets.",
+      "Built dynamic analytical reports and executive dashboards for business metrics.",
+    ],
+    highlights: ["Salesforce CRM", "Flows", "Validation Rules", "Permission Sets", "Reports & Dashboards"],
   },
 ];
 
 const education = [
   {
     degree: "B.Tech -- CSE (AI & ML)",
-    institution: "Parul University, Vadodara",
+    institution: "Parul University, Vadodara, Gujarat",
     period: "2023 -- 2027",
-    score: "CGPA: 8.12",
+    score: "CGPA: 7.75/10",
     description:
-      "Specializing in Artificial Intelligence, Machine Learning, Data Structures & Algorithms, Database Management, and Full-Stack Engineering.",
+      "Specializing in Artificial Intelligence, Machine Learning, Deep Learning, Full-Stack Development, Data Structures & Algorithms, and System Design.",
   },
   {
-    degree: "Intermediate -- MPC",
-    institution: "Sri Chaitanya College, Guntur",
+    degree: "Intermediate (MPC)",
+    institution: "Sri Sudha Junior College",
     period: "2021 -- 2023",
-    score: "93.9%",
-    description: "Mathematics, Physics, and Chemistry core coursework.",
+    score: "Percentage: 91.18%",
+    description: "Mathematics, Physics, and Chemistry core coursework with academic excellence.",
   },
 ];
 
 const certifications = [
   {
-    name: "Best Performer Award",
-    issuer: "Elevate Labs",
-    link: "https://drive.google.com/file/d/1X8oft_aRl5cBs3hmkHmy7-f2qKxqVHML/view?usp=sharing",
+    name: "Machine Learning Internship",
+    issuer: "APSCHE (Sri Vensy Tech)",
+    link: "https://drive.google.com/file/d/1Ko7FdFGu3MdKkxKw3iKW9RF_UEuT5z7R/view?usp=sharing",
+  },
+  {
+    name: "DSA Internship",
+    issuer: "APSCHE (Sri Vensy Tech)",
+    link: "https://drive.google.com/file/d/1h-k12hsPF_aW-CcJIhg4erJpLN903-Az/view?usp=sharing",
+  },
+  {
+    name: "Salesforce Admin Internship",
+    issuer: "APSCHE (Sri Vensy Tech)",
+    link: "https://drive.google.com/file/d/1lra6L14dJr9sDkAodR8JbP1WAXMRx3uU/view?usp=sharing",
   },
   {
     name: "AWS Academy Graduate",
     issuer: "AWS Academy",
-    link: "https://drive.google.com/file/d/19KU2JP--vHTSRRRsOSGjwKcnrnpEcg0z/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1c_u-TDfZFyiwXSDZ9r6KisCG89vGLYY7/view?usp=sharing",
   },
   {
-    name: "Python Essentials 1",
-    issuer: "Cisco Networking Academy",
-    link: "https://drive.google.com/file/d/10Bsm0t5AJYcDeUDcfg-SEsxk2FFEFg8M/view?usp=sharing",
+    name: "AI/ML Hackathon 2025 (Top 3%)",
+    issuer: "Parul University",
+    link: "https://github.com/bharathkumark694368-beep",
   },
   {
-    name: "Data Science",
-    issuer: "Certification Program",
-    link: "https://drive.google.com/file/d/1pVM_xqlKjgAxRreWuMZDmxV75y52HWg2/view?usp=sharing",
-  },
-  {
-    name: "Mastering DSA",
-    issuer: "Algorithms Certification",
-    link: "https://drive.google.com/file/d/1c9_Haq1vhq11KhCyYdFVkhtQLmq6MgLg/view?usp=sharing",
-  },
-  {
-    name: "Generative AI for All",
-    issuer: "AI Specialization",
-    link: "https://drive.google.com/file/d/1-pKfCTjm7mTXxdV-yPmZq-HzARzWKv42/view?usp=sharing",
+    name: "CDC Aptitude & Comm (Top 5%)",
+    issuer: "Parul University",
+    link: "https://github.com/bharathkumark694368-beep",
   },
 ];
 
 const marqueeItems = [
+  "AI & ML SPECIALIST",
   "FULL-STACK DEVELOPER",
-  "AI & ML ENGINEER",
-  "PYTHON & REACT.JS",
-  "DJANGO & NODE.JS",
+  "PYTHON & TENSORFLOW",
+  "REACT.JS & NODE.JS",
+  "SALESFORCE ADMIN",
   "POSTGRESQL & GEMINI AI",
 ];
 
@@ -219,10 +253,10 @@ function Navbar() {
           className="text-white text-xl sm:text-2xl font-black tracking-tighter italic uppercase group flex items-center shrink-0"
         >
           <span className="text-red-600 drop-shadow-[0_0_10px_rgba(220,38,38,0.8)]">
-            S
+            B
           </span>
           <span className="group-hover:text-red-500 transition-colors duration-300">
-            AI KRISHNA.
+            HARATH KUMAR.
           </span>
         </a>
 
@@ -273,7 +307,7 @@ function Navbar() {
           <div className="flex items-center pt-2">
             <a
               href={USER_INFO.resume}
-              download="Sai_Krishna_Resume.pdf"
+              download="Bharath_Kumar_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white bg-[#a31515] px-4 py-2 rounded-lg hover:bg-[#7a0f0f] transition-all w-full justify-center"
@@ -557,9 +591,9 @@ function Hero() {
             className="text-gray-900 text-3xl sm:text-5xl lg:text-6xl font-black tracking-tighter leading-none opacity-0 italic uppercase"
             style={{ textShadow: "3px 3px 0px #ef4444, 6px 6px 0px #a31515" }}
           >
-            SAI
+            BHARATH
             <br />
-            KRISHNA.
+            KUMAR.
           </h1>
 
           <div ref={subtitleRef} className="opacity-0">
@@ -581,7 +615,7 @@ function Hero() {
 
             <a
               href={USER_INFO.resume}
-              download="Sai_Krishna_Resume.pdf"
+              download="Bharath_Kumar_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-white bg-gray-900 hover:bg-black px-5 sm:px-6 py-2.5 sm:py-3 rounded-lg font-bold transition-all duration-300 cursor-pointer hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(0,0,0,0.2)] uppercase text-xs sm:text-sm group"
@@ -754,7 +788,7 @@ function About() {
               className="text-3xl sm:text-5xl lg:text-7xl font-black tracking-tighter uppercase italic text-gray-900"
               style={{ textShadow: "2px 2px 0px #fca5a5" }}
             >
-              Sai Krishna.
+              Bharath Kumar.
             </h2>
           </div>
 
@@ -764,13 +798,12 @@ function About() {
             style={{ perspective: "1000px" }}
           >
             <p className="origin-bottom">
-              I'm Sai Krishna Gummadidala, a B.Tech CSE (AI & ML) student at Parul University
-              with hands-on experience designing, developing, and deploying full-stack web applications
-              using React, Django, Node.js, and Python.
+              I'm Kuruva Bharath Kumar, a B.Tech CSE (AI & ML) student at Parul University
+              with hands-on experience in machine learning, full-stack development, backend API design, and Salesforce administration.
             </p>
             <p className="origin-bottom">
-              Recognized as <strong>Best Performer</strong> during my Python Developer Internship at Elevate Labs,
-              I specialize in building optimized REST APIs, integrating AI services like Gemini, and engineering responsive user interfaces.
+              I have completed three APSCHE-certified industry internships in Machine Learning, Data Structures and Algorithms, and Salesforce Administration at Sri Vensy Tech.
+              I specialize in Python, TensorFlow, React.js, Node.js, Express.js, PostgreSQL, and Gemini AI for building intelligent web applications.
             </p>
           </div>
 
@@ -781,14 +814,16 @@ function About() {
             <div ref={techRef} className="flex flex-wrap gap-2.5 sm:gap-3">
               {[
                 "Python",
+                "TensorFlow",
                 "React.js",
                 "TypeScript",
-                "Django",
                 "Node.js",
                 "Express.js",
                 "PostgreSQL",
-                "MySQL",
+                "Firebase",
+                "Salesforce",
                 "Gemini AI",
+                "FastAPI",
                 "Tailwind CSS",
               ].map((tech) => (
                 <div
@@ -809,7 +844,7 @@ function About() {
             <div className="glow-frame relative w-48 h-48 sm:w-64 sm:h-64 md:w-[320px] md:h-[320px] rounded-full border-[5px] sm:border-[6px] border-[#a31515] p-2 bg-white shadow-2xl transition-transform duration-500 group-hover:scale-105">
               <img
                 src="/assets/mypic-a3-nZ6gT.png"
-                alt="Sai Krishna Profile"
+                alt="Bharath Kumar Profile"
                 className="w-full h-full object-cover rounded-full grayscale hover:grayscale-0 transition-all duration-700"
               />
             </div>
@@ -1238,12 +1273,25 @@ function ExperienceEducation() {
                       {exp.period}
                     </span>
                   </div>
-                  {exp.award && (
-                    <div className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#a31515] bg-red-50 border border-red-200 px-2.5 py-1 rounded-md mb-3">
-                      <Award className="w-3.5 h-3.5" />
-                      {exp.award}
-                    </div>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    {exp.award && (
+                      <div className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#a31515] bg-red-50 border border-red-200 px-2.5 py-1 rounded-md">
+                        <Award className="w-3.5 h-3.5" />
+                        {exp.award}
+                      </div>
+                    )}
+                    {exp.certificateUrl && (
+                      <a
+                        href={exp.certificateUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-red-700 hover:text-white bg-red-50 hover:bg-[#a31515] border border-red-200 px-2.5 py-1 rounded-md transition-all shadow-sm"
+                      >
+                        <ExternalLink className="w-3 h-3" />
+                        Certificate
+                      </a>
+                    )}
+                  </div>
                   <p className="text-xs sm:text-sm text-gray-600 font-medium leading-relaxed mb-3">
                     {exp.description}
                   </p>
@@ -1584,7 +1632,7 @@ function Contact() {
               Message Delivered!
             </h3>
             <p className="text-xs sm:text-sm text-gray-600 font-medium max-w-md mb-6 leading-relaxed">
-              Thank you for reaching out, {formData.name || "friend"}. Your message has been sent directly to Sai Krishna. You'll receive a response shortly!
+              Thank you for reaching out, {formData.name || "friend"}. Your message has been sent directly to Bharath Kumar. You'll receive a response shortly!
             </p>
             <button
               onClick={() => {
